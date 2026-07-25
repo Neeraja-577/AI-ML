@@ -224,7 +224,7 @@ http://127.0.0.1:5000
 
 ## Author
 
-**Banny Kunavarapu**
+**Medidi Neeraja**
 
 B.Tech – Computer Science and Engineering
 
